@@ -9,16 +9,15 @@ La creación del carrito mezclaba en la capa web responsabilidades de:
 
 
 ## Solución Arquitectónica
-Se desacopló el flujo en capas y patrones creacionales:
+Flujo en capas y patrones creacionales:
 
 ### Service Layer
-Se creó `ShoppingCartService` para orquestar el caso de uso:
+Se creó `ShoppingCartService` para el caso de uso:
 - Recibe datos crudos del request
 - Normaliza líneas de carrito
-- Invoca Builder para crear el agregado
-- Invoca Factory para resolver el cálculo de impuesto
+- Invoca Builder para crear el producto agregado
+- Invoca Factory para calcular el impuesto
 - Calcula subtotal, tax y total
-- Devuelve DTO serializado para la vista
 
 Archivo: `Privilegio_App/services.py`
 
@@ -27,7 +26,6 @@ Se movió la Factory a infraestructura:
 - `TaxCalculatorFactory` en `Privilegio_App/infra/tax_factory.py`
 - Cambia comportamiento por variable de entorno:
 - `TAX_PROVIDER=REAL` -> IVA Colombia 19%
-- `TAX_PROVIDER=MOCK` -> impuesto 0 (útil para desarrollo/pruebas)
 
 ### Builder (dominio)
 Se implementó `ShoppingCartBuilder` para crear el carrito validando consistencia antes de persistir:
