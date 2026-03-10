@@ -5,4 +5,4 @@
 
 ## Entregas
 
-1. [(1)Primera entrega](Entrega-1)
+1. [(1) Primera entrega](Entrega-1)
