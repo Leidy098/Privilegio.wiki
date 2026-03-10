@@ -1,6 +1,6 @@
-# Documentación del Proyecto: Privilegio Store
+# Documentación Primera Entrega del Proyecto: Privilegio Store
 
-Bienvenido a la documentación técnica del e-commerce **Privilegio**. Este documento detalla la arquitectura, el modelo de datos y el estado actual del desarrollo basado en el backlog oficial.
+Esta es la documentación técnica del e-commerce **Privilegio**. Este documento detalla la arquitectura, el modelo de datos y el estado actual del desarrollo.
 
 ---
 
@@ -8,7 +8,7 @@ Bienvenido a la documentación técnica del e-commerce **Privilegio**. Este docu
 El proyecto está construido bajo el framework **Django**, siguiendo una arquitectura de **Capa de Servicios (Service Layer)** para desacoplar la lógica de negocio de las vistas y modelos.
 
 * **Frontend:** Django Templates (HTML5, CSS3, JavaScript).
-* **Backend:** Python 3.x / Django.
+* **Backend:** Python 3.12.3 / Django.
 * **Patrones utilizados:** Service Pattern, Factory Pattern, Builder Pattern.
 
 ---
@@ -36,7 +36,7 @@ Endpoints actualmente operativos en el sistema:
 ---
 
 ## 4. Requisitos Implementados (Backlog)
-De acuerdo al plan de desarrollo, se han completado los siguientes hitos:
+De acuerdo al plan de desarrollo, se han completado los siguientes requisitos:
 
 ### Gestión de Catálogo e Inventario
 * **RF04, RF05, RF06:** Visualización de catálogo, detalles de producto y control de disponibilidad mediante el modelo `Product`.
