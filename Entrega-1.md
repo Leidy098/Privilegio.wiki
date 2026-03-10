@@ -59,9 +59,9 @@ Los archivos clave que contienen la inteligencia del negocio son:
 ---
 
 ## 6. Próximos Pasos
-* [-] **RF01-RF03:** Implementación del Registro y Perfil de Usuarios (Auth).
-* [-] **RF12-RF14:** Integración de Pasarela de Pagos y Generación de Facturas.
-* [-] **RF15-RF17:** Módulo de Logística y Seguimiento de Envíos.
+* [] **RF01-RF03:** Implementación del Registro y Perfil de Usuarios (Auth).
+* [] **RF12-RF14:** Integración de Pasarela de Pagos y Generación de Facturas.
+* [] **RF15-RF17:** Módulo de Logística y Seguimiento de Envíos.
 
 ---
 
